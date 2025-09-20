@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9434BC45-5B47-4A02-BE71-A710BF003C7E}|Infrastructure\\Infrastructure.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9434BC45-5B47-4A02-BE71-A710BF003C7E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|solutionrelative:application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\hiringconsultanttaskusermgmt\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|solutionrelative:hiringconsultanttaskusermgmt\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Migrations\\20250920101728_changeUSERIDTOAUTOINCREMENT.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\Migrations\\20250920101728_changeUSERIDTOAUTOINCREMENT.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9434BC45-5B47-4A02-BE71-A710BF003C7E}|Infrastructure\\Infrastructure.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9434BC45-5B47-4A02-BE71-A710BF003C7E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\hiringconsultanttaskusermgmt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|solutionrelative:hiringconsultanttaskusermgmt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Migrations\\20250920095542_Create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\Migrations\\20250920095542_Create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9434BC45-5B47-4A02-BE71-A710BF003C7E}|Infrastructure\\Infrastructure.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\infrastructure\\migrations\\20250920081909_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9434BC45-5B47-4A02-BE71-A710BF003C7E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20250920081909_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\hiringconsultanttaskusermgmt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|solutionrelative:hiringconsultanttaskusermgmt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\hiringconsultanttaskusermgmt\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|solutionrelative:hiringconsultanttaskusermgmt\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\hiringconsultanttaskusermgmt\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{77EB2D08-012A-48DC-B867-CDF8034E119E}|HiringConsultantTaskUserMGMT\\API.csproj|solutionrelative:hiringconsultanttaskusermgmt\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9434BC45-5B47-4A02-BE71-A710BF003C7E}|Infrastructure\\Infrastructure.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9434BC45-5B47-4A02-BE71-A710BF003C7E}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\application\\common\\appexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|solutionrelative:application\\common\\appexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B820FB78-5DCC-4810-8051-32348B49DFDA}|Domain\\Domain.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B820FB78-5DCC-4810-8051-32348B49DFDA}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\application\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36E8C7C-C92A-4D29-BD8A-18DC425525A1}|Application\\Application.csproj|solutionrelative:application\\dtos\\userdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B820FB78-5DCC-4810-8051-32348B49DFDA}|Domain\\Domain.csproj|c:\\users\\hamma\\source\\repos\\hiringconsultanttaskusermgmt\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B820FB78-5DCC-4810-8051-32348B49DFDA}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250920101728_changeUSERIDTOAUTOINCREMENT.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Migrations\\20250920101728_changeUSERIDTOAUTOINCREMENT.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250920101728_changeUSERIDTOAUTOINCREMENT.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Migrations\\20250920101728_changeUSERIDTOAUTOINCREMENT.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250920101728_changeUSERIDTOAUTOINCREMENT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T10:17:28.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250920095542_Create.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Migrations\\20250920095542_Create.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250920095542_Create.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Migrations\\20250920095542_Create.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250920095542_Create.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:55:43.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250920081909_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Migrations\\20250920081909_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250920081909_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Migrations\\20250920081909_InitialCreate.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250920081909_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:19:10.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\appsettings.json",
+              "RelativeDocumentMoniker": "HiringConsultantTaskUserMGMT\\appsettings.json",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\appsettings.json",
+              "RelativeToolTip": "HiringConsultantTaskUserMGMT\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T08:08:35.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\Program.cs",
+              "RelativeDocumentMoniker": "HiringConsultantTaskUserMGMT\\Program.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\Program.cs",
+              "RelativeToolTip": "HiringConsultantTaskUserMGMT\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:06:24.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "HiringConsultantTaskUserMGMT\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "HiringConsultantTaskUserMGMT\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:05:58.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "HiringConsultantTaskUserMGMT\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "HiringConsultantTaskUserMGMT\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:02:33.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T08:00:33.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:59:17.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Services\\UserService.cs",
+              "RelativeToolTip": "Application\\Services\\UserService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIAwwC8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:55:14.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppExceptions.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Common\\AppExceptions.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\AppExceptions.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Common\\AppExceptions.cs",
+              "RelativeToolTip": "Application\\Common\\AppExceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:54:35.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAApwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T07:53:44.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:46:53.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserDtos.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\DTOs\\UserDtos.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\UserDtos.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\DTOs\\UserDtos.cs",
+              "RelativeToolTip": "Application\\DTOs\\UserDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:42:55.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:37:48.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Domain",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T17:37:16.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Infrastructure",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T17:28:34.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Application",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T17:28:01.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Api",
+              "DocumentMoniker": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\Api.csproj",
+              "RelativeDocumentMoniker": "HiringConsultantTaskUserMGMT\\Api.csproj",
+              "ToolTip": "C:\\Users\\hamma\\source\\repos\\HiringConsultantTaskUserMGMT\\HiringConsultantTaskUserMGMT\\Api.csproj",
+              "RelativeToolTip": "HiringConsultantTaskUserMGMT\\Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T17:27:28.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
